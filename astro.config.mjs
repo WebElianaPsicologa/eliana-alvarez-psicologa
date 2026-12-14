@@ -46,6 +46,9 @@ export default defineConfig({
         optional: false,
         default: "INFORM_VALID_TOKEN",
       }),
+      RESEND_API_KEY: envField.string({ context: "server", access: "secret", optional: true }),
+      CONTACT_TO_EMAIL: envField.string({ context: "server", access: "secret", optional: true }),
+      CONTACT_FROM_EMAIL: envField.string({ context: "server", access: "secret", optional: true }),
     },
   },
 
